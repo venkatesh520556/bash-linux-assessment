@@ -1,0 +1,11 @@
+#version: "3.9"
+
+services:
+  find-duplicates:
+    image: find-duplicates:latest
+    container_name: find-duplicates
+    working_dir: /app
+    command: /bin/bash -c "./run-tests.sh"
+    volumes:
+      - ./:/app
+    tty: true

@@ -1,0 +1,18 @@
+id: find-duplicates
+title: Find Duplicates Count
+description: |
+  Reads lines from stdin, outputs duplicates with count greater than one, sorted alphabetically.
+instruction: |
+  Write a Bash script that reads multiple input lines (strings), counts how many times each line appears,
+  and prints only those lines that appear more than once along with their count. The output should be
+  sorted alphabetically.
+tags:
+  - bash
+  - duplicates
+  - linux
+author: your-email@example.com
+difficulty: easy
+timeout: 300
+entry_point: solution.sh
+docker_image: find-duplicates:latest
+test_script: run-tests.sh
